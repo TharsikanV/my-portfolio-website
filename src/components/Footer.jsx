@@ -15,13 +15,13 @@ const Footer = () => {
         </Link>
 
         <div className="flex gap-6 mb-8 mt-2">
-          <a href="https://github.com/TharsikanV" className="text-gray-400 hover:text-white transition-colors">
+          <a href="https://github.com/TharsikanV" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
             <AiFillGithub size={30} />
           </a>
-          <a href="https://linkedin.com/in/tharsikan-visvalinkam-886994242/" className="text-gray-400 hover:text-white transition-colors">
+          <a href="https://linkedin.com/in/tharsikan-visvalinkam-886994242/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
             <AiFillLinkedin size={30} />
           </a>
-          <a href="https://gitlab.com/Tharsikan2000" className="text-gray-400 hover:text-white transition-colors">
+          <a href="https://gitlab.com/Tharsikan2000" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
             <FaSquareGitlab size={30}/>
           </a>
         </div>
